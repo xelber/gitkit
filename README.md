@@ -3,6 +3,64 @@
 GitKit is a Git client that runs in your web browser. It has the same feature set as SourceTree.
 A small Node.js server runs `git` on your computer. The browser shows the result.
 
+![GitKit history view with the commit graph](docs/screenshots/03-history.png)
+
+## How it works
+
+### 1. Open your repositories
+
+Start GitKit and open http://127.0.0.1:7420. Click **Add** to open a folder that uses Git, **Clone** to copy one from a URL, or **Create** to start a new one. Each repository opens in its own tab.
+
+![Repository list](docs/screenshots/01-repositories.png)
+
+### 2. Stage and commit
+
+**File status** shows your changes. Tick a file to stage it, or click single lines in the diff and click **Stage lines**. Type a message and click **Commit** (or press Ctrl/Cmd+Enter). Tick **Push changes immediately** to push in the same step.
+
+![File status with one line selected](docs/screenshots/02-file-status.png)
+
+### 3. Read the history
+
+**History** shows all branches as a graph, with branch, remote and tag labels. Click a commit to see its files and diff.
+
+Right-click a commit for more actions: checkout, merge, rebase, new branch or tag, cherry-pick, revert, reset, interactive rebase, bisect and create patch.
+
+![Commit menu](docs/screenshots/04-commit-menu.png)
+
+### 4. Pull and push
+
+Use **Pull**, **Push** and **Fetch** in the toolbar. The badges show how many commits are waiting. In the Push dialog you choose the branches, the remote branch names and tracking.
+
+![Push dialog](docs/screenshots/05-push.png)
+
+### 5. Stash your work
+
+Click **Stash** to put changes away. Click a stash in the sidebar to see it, then apply or delete it.
+
+![Stash view](docs/screenshots/06-stash.png)
+
+### 6. Search
+
+**Search** finds commits by message, file content, author, path or SHA.
+
+![Search](docs/screenshots/07-search.png)
+
+### 7. Resolve conflicts
+
+When a merge, rebase or cherry-pick stops, a banner tells you what to do. Click **Resolve using Mine** or **Resolve using Theirs**, or **Edit result…** to combine both versions. Then click **Commit merge** (or **Continue**).
+
+![Merge conflict](docs/screenshots/08-conflict.png)
+
+![Merge editor](docs/screenshots/09-merge-editor.png)
+
+### Dark theme
+
+Click the sun icon at the top right to switch between light and dark.
+
+![Dark theme](docs/screenshots/10-dark-theme.png)
+
+The screenshots use a demo repository. To make them again after a UI change, run `npm run screenshots`.
+
 ## Requirements
 
 - Node.js 20 or later
