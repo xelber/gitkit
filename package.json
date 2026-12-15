@@ -1,0 +1,27 @@
+{
+  "name": "gitkit",
+  "version": "1.0.0",
+  "description": "GitKit - a web-based Git client with a SourceTree-like feature set",
+  "type": "module",
+  "bin": {
+    "gitkit": "bin/gitkit.js"
+  },
+  "scripts": {
+    "start": "node bin/gitkit.js",
+    "dev": "node --watch bin/gitkit.js",
+    "test": "node --test --test-concurrency=1 test/api/*.test.js",
+    "test:e2e": "playwright test --project=chromium",
+    "test:e2e:all-browsers": "playwright test",
+    "test:all": "npm test && npm run test:e2e"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  }
+}
